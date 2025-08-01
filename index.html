@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora VLSM</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- EN EL FUTURO OLVIDARAS COMO FUNNCIONA ESTE CODIGO ASI QUE AQUI UNA AYUDA -->
+    <div class="container">
+        <h1>Calculadora VLSM</h1>
+        <p class="description">
+            Ingresa una red principal y define tus subredes para calcular el direccionamiento IP de manera eficiente.
+        </p>
+
+        <div class="card">
+            <h2>1. Red Principal</h2>
+            <div class="input-group">
+                <label for="mainNetworkInput">Direccion de Red (formato CIDR):</label>
+                <input type="text" id="mainNetworkInput" placeholder="Ej: 192.168.10.0/24">
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>2. Requisitos de Subredes</h2>
+            <div class="input-group">
+                <label for="subnetCountInput">Cuantas subredes necesitas?</label>
+                <input type="number" id="subnetCountInput" min="1" value="1">
+            </div>
+            <div id="hostInputsContainer">
+                <!-- Los inputs para los hosts se generaran aqui con javaScript -->
+            </div>
+        </div>
+
+        <button id="calculateBtn">Calcular VLSM</button>
+        
+        <div id="errorContainer" class="error-message"></div>
+        
+        <div id="resultsContainer">
+            <!-- Los resultados seran mostrados aqui -->
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
